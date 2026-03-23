@@ -1,16 +1,34 @@
-## Hi there 👋
+## Hey, I'm Vitória 👋
 
-<!--
-**VicFmartins/VicFmartins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I don't call myself a fullstack dev — I call myself a **Builder**.
 
-Here are some ideas to get you started:
+I work across multiple domains (cloud, data, AI, backend) always thinking about architecture first. My belief? The future belongs to those who know how to embed LLMs into real systems and make them actually useful.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🎓 Certifications & Programs
+
+- ☁️ **AWS** — Escola da Nuvem: Cloud Foundations + Developer
+- 🤖 **Azure AI-102** — Machine Learning & AI (because ML is a passion, not just a buzzword)
+- 🏛️ **Oracle Cloud (OCI) x6** — Data, DevOps, AI, and more
+- 🔐 **Cisco Cyber** — via Mulher Digital Já Brasil program
+- 📊 **ADA + Caixa Econômica** — 6-month intensive: Data Analysis with mentoring & scholarship
+- ☕ **Oracle ONE** — Java Backend + AI program (full completion)
+- 💻 **Alura** — C# and Java
+
+---
+
+### 🔧 What I Build With
+
+`Java` `C#` `Python` `Cloud Architecture` `Data Pipelines` `AI/ML` `LLM Integration`
+
+---
+
+### 💡 My Take on Tech
+
+> "Including LLMs in your architecture isn't hype —
+>  it's the difference between a project that works and one that scales."
+
+---
+
+### 📫 Let's connect
